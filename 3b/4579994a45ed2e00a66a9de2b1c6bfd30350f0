@@ -1,0 +1,14 @@
+components/recently.tsx
+  h_dd98f6a636444d 7-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3b4579994a45ed2e00a66a9de2b1c6bfd30350f0",
+  "prompts": {},
+  "humans": {
+    "h_dd98f6a636444d": {
+      "author": "brucewang15 <bruce.wang15@outlook.com>"
+    }
+  }
+}
