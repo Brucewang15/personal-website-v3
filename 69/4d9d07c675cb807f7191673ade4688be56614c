@@ -1,0 +1,27 @@
+components/projects.tsx
+  h_dd98f6a636444d 9,16-22,29,36,43,50
+components/recently.tsx
+  s_3350bea35f918d::t_747fe18e70d3d4 8
+  h_dd98f6a636444d 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "694d9d07c675cb807f7191673ade4688be56614c",
+  "prompts": {},
+  "humans": {
+    "h_dd98f6a636444d": {
+      "author": "brucewang15 <bruce.wang15@outlook.com>"
+    }
+  },
+  "sessions": {
+    "s_3350bea35f918d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "092f7bd6-4ad3-4b56-8d78-eb1e7e8b6019",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "brucewang15 <bruce.wang15@outlook.com>"
+    }
+  }
+}
