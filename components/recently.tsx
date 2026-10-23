@@ -4,8 +4,8 @@ import SectionHeading from "./effects/section-heading"
 
 const recentlyItems = [
   "Playing table tennis",
-  "Learning about systems and infra",
-  "Working on an inference project",
+  "Learning about inference and systems",
+  "Building a mini vLLM from scratch",
 ]
 
 export default function Recently() {
