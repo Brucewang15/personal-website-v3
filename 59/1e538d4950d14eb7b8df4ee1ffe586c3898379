@@ -1,0 +1,49 @@
+temp/dark.html
+  s_32eee69b95cd37::t_ee15f947d7adb5 6-8
+  s_32eee69b95cd37::t_27caf66bab24e5 4
+  s_32eee69b95cd37::t_e3c40f8eea24f2 1-3,5,9-14
+components/hero.tsx
+  h_dd98f6a636444d 28-37,46,49,57
+  s_0fb750eea451f6::t_4b63dabe438df2 18,45,58,70
+temp/make.sh
+  s_32eee69b95cd37::t_e3c40f8eea24f2 1-5,7-10,12,16,18-23,25-26
+  s_32eee69b95cd37::t_27caf66bab24e5 11,24
+  s_32eee69b95cd37::t_7af57218b3251c 6,17
+  s_32eee69b95cd37::t_ee15f947d7adb5 13-15
+temp/light.html
+  s_32eee69b95cd37::t_7af57218b3251c 10
+  s_32eee69b95cd37::t_e3c40f8eea24f2 1-3,5,9,11-14
+  s_32eee69b95cd37::t_27caf66bab24e5 4
+  s_32eee69b95cd37::t_ee15f947d7adb5 6-8
+public/gimlet-labs-logo.svg
+  h_dd98f6a636444d 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "591e538d4950d14eb7b8df4ee1ffe586c3898379",
+  "prompts": {},
+  "humans": {
+    "h_dd98f6a636444d": {
+      "author": "brucewang15 <bruce.wang15@outlook.com>"
+    }
+  },
+  "sessions": {
+    "s_0fb750eea451f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "46ea5357-9cc0-4382-96c3-959329ae7cc3",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "brucewang15 <bruce.wang15@outlook.com>"
+    },
+    "s_32eee69b95cd37": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b313feb4-9ac9-4215-8eb9-315f769e8ec6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "brucewang15 <bruce.wang15@outlook.com>"
+    }
+  }
+}
