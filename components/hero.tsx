@@ -15,7 +15,7 @@ export default function Hero() {
       </div>
 
       <p className="text-base text-foreground leading-8">
-        I&apos;m currently studying computer science at{" "}
+        I study computer science at{" "}
         <OrgName
           src="/waterloo_logo.png"
           alt="UWaterloo"
@@ -25,6 +25,16 @@ export default function Hero() {
         .
         <br />
         <br />
+        This winter, I&apos;ll be joining{" "}
+        <OrgName
+          src="/gimletlogo.jpeg"
+          alt="Gimlet Labs"
+          name="Gimlet Labs"
+          href="https://gimletlabs.ai/"
+        />
+        {" "}as a Member of Technical Staff Intern working on multi-silicon inference systems.
+        <br />
+        <br />
         Previously, I was a Member of Technical Staff Intern at{" "}
         <OrgName
           src="/mercor_no_bg.png"
@@ -32,12 +42,11 @@ export default function Hero() {
           name="Mercor"
           href="https://mercor.com"
         />
-        , where I worked on post-training evals and infra for frontier labs, including building out RL environments, sandbox
-        orchestration, deterministic and agentic verifiers, agent harnesses,
-        QC pipelines, and platform engineering.
+        , where I worked on post-training evals for frontier labs, including RL environments, sandbox
+        orchestration, verifiers, QC pipelines, and the annotation platform.
         <br />
         <br />
-        Before that, I was a software engineering intern at{" "}
+        Before that, I was a Software Engineering Intern at{" "}
         <OrgName
           src="/plato_logo.png"
           alt="Plato"
@@ -45,8 +54,8 @@ export default function Hero() {
           href="https://plato.so"
           logoWrapperClassName=""
         />
-        , where I worked on synthetic data generation pipelines for CUA RL
-        environments and sandbox tooling.
+        , where I worked on synthetic data pipelines for computer-use RL
+        environments.
         <br />
         <br />
         Feel free to reach out to me on{" "}
@@ -58,7 +67,7 @@ export default function Hero() {
         >
           <HoverUnderline>linkedin</HoverUnderline>
         </Link>{" "}
-        or by {" "}
+        or by{" "}
         <Link
           href="mailto:b225wang@uwaterloo.ca"
           className="font-bold text-black dark:text-white"
